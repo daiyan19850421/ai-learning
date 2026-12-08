@@ -1,0 +1,3 @@
+source_system,warehouse_code,sku,product_id,product_name,batch_no,qty,source_updated_at
+dummyjson,DEFAULT,BEA-ESS-ESS-001,1,Essence Mascara Lash Princess,NULL,99,2026-05-23 11:27:41.868
+dummyjson,DEFAULT,BEA-GLA-EYE-002,2,Eyeshadow Palette with Mirror,NULL,34,2025-08-24 16:52:47.806
